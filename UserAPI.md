@@ -5,6 +5,15 @@
   - 회원가입을 통한 유저 생성은 /users/** 경로만 접근 가능
   - admin 계정은 모든 경로 가능
 
+<br>
+
+- endpoint
+  - **[POST] /join**
+  - **[POST] /login**
+  - **[GET] /users/{email}**
+  - **[PATCH] /users/{email}**
+  - **[DELETE] /users/{email}**
+
 ---
 # [POST] /join
 - 회원가입
