@@ -1,5 +1,9 @@
 
 # backend 공통사항
+- 현재 migration이 적용되어 있지 않음 - 추후 개선 예정 (flyway)
+- 코드 작성은 카멜표기법(Camel case) 사용
+
+
 ## application.properties
 - 자신의 디비 및 여러 환경 설정을 직접 해야 함
 ```
