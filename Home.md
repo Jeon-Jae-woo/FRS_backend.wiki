@@ -1,4 +1,3 @@
-
 # backend 공통사항
 - 현재 migration이 적용되어 있지 않음 - 추후 개선 예정 (flyway)
 - 코드 작성은 카멜표기법(Camel case) 사용
