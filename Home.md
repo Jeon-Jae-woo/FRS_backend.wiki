@@ -1,3 +1,5 @@
+
+# backend 공통사항
 ## application.properties
 - 자신의 디비 및 여러 환경 설정을 직접 해야 함
 ```
