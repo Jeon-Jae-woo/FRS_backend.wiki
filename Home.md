@@ -1,6 +1,7 @@
 # backend 공통사항
 - 현재 migration이 적용되어 있지 않음 - 추후 개선 예정 (flyway)
-- 코드 작성은 카멜표기법(Camel case) 사용
+- 변수명 규칙은 카멜표기법(Camel case) 사용
+- 클래스, 함수 규칙은 파스칼표기법(Pascal Case) 사용
 
 
 ## application.properties
