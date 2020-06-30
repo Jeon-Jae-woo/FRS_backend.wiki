@@ -29,4 +29,4 @@ spring.security.user.password=...
 ```
 
 # AWS
-무료 기간 끝남 ㅋ
+무료 기간 끝나서 1$ 나감 ㅋㅋ
