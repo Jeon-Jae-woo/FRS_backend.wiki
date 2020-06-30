@@ -27,3 +27,5 @@ spring.security.user.name=... # 스프링 시큐리티 name, password 설정
 spring.security.user.password=...
 ```
 
+# AWS
+무료 기간 끝남 ㅋ
