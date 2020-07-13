@@ -30,7 +30,8 @@
     "password":"rldjr2!!!!",
     "age":22,
     "name":"jaewoos",
-    "nationality":"kr"
+    "nationality":"kr",
+    "gender":"man"
 }
 ```
 
@@ -46,6 +47,7 @@
     "nationality": "korea",
     "createAt": "2020-05-27T14:20:27.956",
     "updatedAt": "2020-05-27T14:20:27.956",
+    "gender":"man",
     "roles": [
         "ROLE_USER"
     ]
@@ -160,6 +162,7 @@
     "name": "jaewoo",
     "age": 10,
     "nationality": "korea",
+    "gender":"man",
     "createAt": "2020-05-27T14:35:55.128",
     "updatedAt": "2020-05-27T14:35:55.128",
     "roles": [
