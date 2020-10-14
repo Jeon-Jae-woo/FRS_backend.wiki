@@ -1,13 +1,14 @@
 # Tour API
   - 관광지 정보 조회, 관광지 리스트
   - **추가적인 수정 작업 더 필요함**
-  - 이미지 없고 디비도 없음 ㅋㅋ
+    - 이미지 작업 추가 필요
 
 <br>
 
 - endpoint
   - **[GET] /tour/{id}**
   - **[GET] /tour/list**
+  - **[GET] /tour/address**
 
 ---
 # [GET] /tour/{id}
