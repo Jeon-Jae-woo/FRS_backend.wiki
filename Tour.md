@@ -9,6 +9,7 @@
   - **[GET] /tour/{id}**
   - **[GET] /tour/list**
   - **[GET] /tour/address**
+  - **[GET] /tour/list/{thema}**
 
 ---
 # [GET] /tour/{id}
