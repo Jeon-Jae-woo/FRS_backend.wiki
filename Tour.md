@@ -148,3 +148,156 @@
     }
 }
 ```
+<br>
+<br>
+
+# [GET] /tour/address
+- location 관광지 리스트
+
+## Headers
+- X
+
+## Parameter
+- parameter를 보내지 않으면 동작하지 않음
+- parameter는 location에 맞는 name으로 보내야 동작
+```
+    location="지역이름"
+    page=0 // 1페이지는 0부터 시작
+```
+- ex) localhost:8080/tour/list/address?location="Seoul"&&page=0
+
+## Body
+- X
+
+## Response
+- 성공
+```
+{
+    "_embedded": {
+        "tupleBackedMapList": [
+            {
+                "address": "323, Sowol-ro, Yongsan-gu, Seoul\n\t\t\t",
+                "id": 4,
+                "tourName": "Namsan Botanical Garden (남산 야외식물원)",
+                "bigCol": "Nature",
+                "summery": "Namsan Outdoor Botanical Garden opened its doors on February 18, 1997 in Hannam-dong, where the residential complex for foreigners once stood before it was demolished in 1994. Covering an area of around 59㎡, it is divided into 13 themed gardens with a total 117,132 plants from 269 species. Among this diversity, 60,912 plants from 129 species are tree types and 56,220 plants from 140 species are grass types. The 13 themed gardens include a garden of herbal medicine, apricot trees, wildflowers, royal azaleas, shrubs, and commercial plants.",
+                "smallCol": "Nature",
+                "midCol": "Natural Sites"
+            },
+            {
+                "address": "57, Hoegi-ro, Dongdaemun-gu, Seoul\n\t\t\t",
+                "id": 39,
+                "tourName": "Hongneung Arboretum (홍릉수목원)",
+                "bigCol": "Nature",
+                "summery": "Hongneung Arboretum was the first arboretum in Korea, established in 1922 when experimental forests were built on Hongneung Royal Tomb, the burial mound of Queen Myeong-Seong. Hongneung Arboretum is managed by the Korea Forest Service, and houses a variety of domestic and international plants for both visitors to enjoy and researchers to study. The arboretum and Forest Sciece Exhibition Hall are open to the public. Student groups can enjoy natural science and forestry experiences with advanced reservation.",
+                "smallCol": "Nature",
+                "midCol": "Natural Sites"
+            },
+
+        ...
+
+        ]
+    },
+    "_links": {
+        "first": {
+            "href": "http://localhost:8080/tour/list/address?page=0&size=10"
+        },
+        "self": {
+            "href": "http://localhost:8080/tour/list/address?page=0&size=10"
+        },
+        "next": {
+            "href": "http://localhost:8080/tour/list/address?page=1&size=10"
+        },
+        "last": {
+            "href": "http://localhost:8080/tour/list/address?page=54&size=10"
+        }
+    },
+    "page": {
+        "size": 10,
+        "totalElements": 543,
+        "totalPages": 55,
+        "number": 0
+    }
+}
+```
+
+- 실패
+  - location을 보내지 않은 경우
+```
+{
+    "localDateTime": "2020-11-11T11:17:24.448",
+    "message": "Tour Not Found",
+    "details": "uri=/tour/list/address"
+}
+```
+
+
+
+# [GET] /tour/list/{thema}
+- 테마 종류에 맞는 관광지 리스트
+
+## Headers
+- X
+
+## Parameter
+```
+    ipAddress/tour/list/{thema} -- {thema}에 해당하는 테마를 입력하고 보냄(shopping...Cuisine...)
+    ipAddress/tour/list/{thema}?page=0 -- 1페이지는 0부터 시작
+```
+
+## Body
+- X
+
+## Response
+- 성공
+```
+{
+    "_embedded": {
+        "tupleBackedMapList": [
+            {
+                "address": "52, Jagalchihaean-ro, Jung-gu, Busan\n\t\t\t",
+                "id": 2893,
+                "tourName": "Jagalchi Market Dried Seafood Section (부산 자갈치시장 건어부)",
+                "bigCol": "Cuisine",
+                "summery": "As a main attraction in Busan, Jagalchi Market is one of the largest seafood markets in Asia. It was formed in the aftermath of the Liberation in 1945 and the Korean War in 1950 when refugees and merchants began to sell and exchange seafood there. It sells virtually everything caught in the sea. Its second floor specializes in dried seafood such as dried anchovies, shrimp, dried clams, dried pollacks and so on. These items are not only fresh but also inexpensive. Both retail and wholesale purchases are available.",
+                "smallCol": "Korean Restaurants",
+                "midCol": "Restaurants"
+            },
+            {
+                "address": "52, Jagalchihaean-ro, Jung-gu, Busan\n\t\t\t",
+                "id": 2894,
+                "tourName": "Jagalchi Market Live Fish Section (자갈치시장 활어부)",
+                "bigCol": "Cuisine",
+                "summery": "Jagalchi Market was formed by the people who populated the area after the Liberation in 1945, and the Korean War. As one of the largest seafood markets in Asia, the market offers all kinds of seafood to visitors. It is crowded by merchants and visitors every day and a popular attraction among tourists who want to taste fresh seafood. Its Live Fish Section is the most popular section in the market among visitors enjoying fresh sashimi. Visitors can choose live fish to their likings and eat it sashimi-style.",
+                "smallCol": "Korean Restaurants",
+                "midCol": "Restaurants"
+            },
+
+        ...
+
+        ]
+    },
+    "_links": {
+        "first": {
+            "href": "http://localhost:8080/tour/list/Cuisine?page=0&size=10"
+        },
+        "self": {
+            "href": "http://localhost:8080/tour/list/Cuisine?page=0&size=10"
+        },
+        "next": {
+            "href": "http://localhost:8080/tour/list/Cuisine?page=1&size=10"
+        },
+        "last": {
+            "href": "http://localhost:8080/tour/list/Cuisine?page=45&size=10"
+        }
+    },
+    "page": {
+        "size": 10,
+        "totalElements": 454,
+        "totalPages": 46,
+        "number": 0
+    }
+}
+```
+
+- 실패할 경우 빈 리스트가 반환됨
