@@ -28,4 +28,3 @@ spring.security.user.password=...
 ```
 
 # AWS
-다른 클라우드 사용
