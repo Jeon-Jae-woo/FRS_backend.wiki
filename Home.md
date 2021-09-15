@@ -3,7 +3,6 @@
 - 변수명 규칙은 카멜표기법(Camel case) 사용
 - 클래스, 함수 규칙은 파스칼표기법(Pascal Case) 사용
 - 객체가 디비 테이블로 매핑되는 경우 객체는 카멜 표기법이지만 MySQL에서는 스네이크 표기법(Snake case)으로 지어짐
-- DAO, DTO 구분 없음
 
 ## application.properties
 - 자신의 디비 및 여러 환경 설정을 직접 해야 함
