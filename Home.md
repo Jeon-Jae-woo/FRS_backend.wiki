@@ -28,4 +28,4 @@ spring.security.user.password=...
 ```
 
 # AWS
-- EC2, RDS를 사용했지만, 요금 정책으로 현재는 지웠습니다
+- EC2, RDS를 사용했지만, 요금이 나와 현재는 지웠습니다
