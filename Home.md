@@ -1,5 +1,5 @@
 # backend 공통사항
-- 현재 migration이 적용되어 있지 않음 - 추후 개선 예정 (flyway)
+- 현재 migration이 적용되어 있지 않음 - (flyway)
 - 변수명 규칙은 카멜표기법(Camel case) 사용
 - 클래스, 함수 규칙은 파스칼표기법(Pascal Case) 사용
 - 객체가 디비 테이블로 매핑되는 경우 객체는 카멜 표기법이지만 MySQL에서는 스네이크 표기법(Snake case)으로 지어짐
